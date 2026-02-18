@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+qdrant-client
+sentence-transformers
+PyPDF2
+python-docx
+python-dotenv
+openai
+google-generativeai
+anthropic
